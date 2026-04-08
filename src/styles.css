@@ -205,10 +205,13 @@ a {
 /* Footer */
 
 footer {
+  background-color: var(--bg-blue);
+}
+
+.footer__content {
   display: flex;
   flex-direction: column;
   align-items: center;
-  background-color: var(--bg-blue);
   gap: 1rem;
   padding: 1rem;
 }
@@ -227,16 +230,17 @@ footer .socials {
   font-size: var(--step-3);
 }
 
+.footer__visual {
+  width: 100%;
+  height: 280px;
+  background-color: rgb(75, 75, 75);
+}
+
 @media (min-width: 426px) {
   .projects__grid {
     grid-template-columns: repeat(2, auto);
     gap: 1rem;
   }
-}
-
-header,
-header * {
-  border: 0px solid red;
 }
 
 @media (min-width: 600px) {
@@ -336,6 +340,25 @@ header * {
 
   .projects__grid {
     gap: 2rem;
+  }
+
+  /* Footer */
+
+  footer {
+    display: flex;
+    padding: 2rem;
+    gap: 1.5rem;
+  }
+
+  .footer__content {
+    padding: unset;
+    align-items: start;
+    gap: unset;
+  }
+
+  .footer__visual {
+    flex-grow: 1;
+    height: unset;
   }
 }
 
